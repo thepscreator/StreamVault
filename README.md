@@ -79,16 +79,16 @@ node_ec2_worker -->|"runs encoding"| node_hls_encoder
 node_hls_encoder -->|"uploads HLS"| node_video_store
 node_pipeline -->|"updates catalog"| node_catalog
 
-click node_web_ui "https://github.com/pshah-lab/StreamVault/blob/main/web/src/main.ts"
-click node_catalog "https://github.com/pshah-lab/StreamVault/blob/main/movies.json"
-click node_auth_lambda "https://github.com/pshah-lab/StreamVault/blob/main/services/auth/src/handler.ts"
-click node_pkce_crypto "https://github.com/pshah-lab/StreamVault/blob/main/services/auth/src/crypto.ts"
-click node_hls_player "https://github.com/pshah-lab/StreamVault/blob/main/web/src/main.ts"
-click node_progress_api "https://github.com/pshah-lab/StreamVault/blob/main/backend/main.py"
-click node_jwt_auth "https://github.com/pshah-lab/StreamVault/blob/main/backend/main.py"
-click node_pipeline "https://github.com/pshah-lab/StreamVault/blob/main/scripts/pipeline.sh"
-click node_ec2_worker "https://github.com/pshah-lab/StreamVault/blob/main/scripts/launch-ec2-chunk-job.sh"
-click node_hls_encoder "https://github.com/pshah-lab/StreamVault/blob/main/src/chunkVideo.js"
+click node_web_ui "https://github.com/thepscreator/StreamVault/blob/main/web/src/main.ts"
+click node_catalog "https://github.com/thepscreator/StreamVault/blob/main/movies.json"
+click node_auth_lambda "https://github.com/thepscreator/StreamVault/blob/main/services/auth/src/handler.ts"
+click node_pkce_crypto "https://github.com/thepscreator/StreamVault/blob/main/services/auth/src/crypto.ts"
+click node_hls_player "https://github.com/thepscreator/StreamVault/blob/main/web/src/main.ts"
+click node_progress_api "https://github.com/thepscreator/StreamVault/blob/main/backend/main.py"
+click node_jwt_auth "https://github.com/thepscreator/StreamVault/blob/main/backend/main.py"
+click node_pipeline "https://github.com/thepscreator/StreamVault/blob/main/scripts/pipeline.sh"
+click node_ec2_worker "https://github.com/thepscreator/StreamVault/blob/main/scripts/launch-ec2-chunk-job.sh"
+click node_hls_encoder "https://github.com/thepscreator/StreamVault/blob/main/src/chunkVideo.js"
 
 classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
 classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
@@ -116,7 +116,7 @@ class node_pipeline,node_ec2_worker,node_hls_encoder,node_operator_actor toneInd
 
 ```bash
 # Clone the repository
-git clone https://github.com/pshah-lab/StreamVault.git
+git clone https://github.com/thepscreator/StreamVault.git
 cd StreamVault
 
 # Install dependencies across workspace
