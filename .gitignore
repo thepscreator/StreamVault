@@ -1,0 +1,52 @@
+node_modules/
+dist/
+*.tsbuildinfo
+cdk.out/
+cdk.context.json
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+!*.public.pem
+output/
+stack-outputs.json
+
+# OS & System files
+.DS_Store
+Thumbs.db
+
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Video Input Media
+input/
+
+# Temporary & Audit files
+index.js
+security_audit.md
+
+# Local logs & data
+console_log_2.txt
+*.log
+backend/data/
+
+# Environment-specific notes
+infra/import/README.md
+docs/
+
+# Ignore all .md files except root README.md
+*.md
+!/README.md
+!/DESIGN.md
+!/CREDITS.md
+
+
+*.sarif

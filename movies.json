@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sintel",
+    "title": "Sintel",
+    "subtitle": "",
+    "year": 2010,
+    "hlsName": "sintel",
+    "outputPrefix": "output/sintel",
+    "sourceFile": "input/sintel.mp4",
+    "genres": [
+      "animation",
+      "fantasy"
+    ],
+    "poster": "posters/sintel.jpg"
+  },
+  {
+    "id": "big-buck-bunny",
+    "title": "Big Buck Bunny",
+    "subtitle": "",
+    "year": 2008,
+    "hlsName": "big-buck-bunny",
+    "outputPrefix": "output/big-buck-bunny",
+    "sourceFile": "input/big-buck-bunny.mp4",
+    "genres": [
+      "animation"
+    ],
+    "poster": "posters/big-buck-bunny.jpg"
+  },
+  {
+    "id": "tears-of-steel",
+    "title": "Tears of Steel",
+    "subtitle": "",
+    "year": 2012,
+    "hlsName": "tears-of-steel",
+    "outputPrefix": "output/tears-of-steel",
+    "sourceFile": "input/tears-of-steel.mp4",
+    "genres": [
+      "sci-fi"
+    ],
+    "poster": "posters/tears-of-steel.jpg"
+  },
+  {
+    "id": "elephants-dream",
+    "title": "Elephants Dream",
+    "subtitle": "",
+    "year": 2006,
+    "hlsName": "elephants-dream",
+    "outputPrefix": "output/elephants-dream",
+    "sourceFile": "input/elephants-dream.mp4",
+    "genres": [
+      "animation",
+      "sci-fi"
+    ],
+    "poster": "posters/elephants-dream.jpg"
+  }
+]
